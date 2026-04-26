@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Семейный бюджет</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Приветственный лендинг -->
+  <header class="hero">
+    <div class="hero__content">
+      <p class="hero__label">Планирование финансов</p>
+      <h1>Семейный бюджет под контролем</h1>
+      <p class="hero__text">
+        Простой калькулятор помогает считать доходы и расходы, видеть баланс и получать рекомендации.
+      </p>
+      <a href="#budgetCalculator" class="hero__button">Начать расчёт</a>
+    </div>
+  </header>
+
+  <!-- Основной контейнер калькулятора -->
+  <main class="container" id="budgetCalculator">
+    <h2>Калькулятор семейного бюджета</h2>
+
+    <!-- Блок доходов -->
+    <section class="section">
+      <h3>Доходы</h3>
+
+      <label for="salary1">Зарплата 1 члена семьи</label>
+      <input type="number" id="salary1" placeholder="Например: 80000" />
+
+      <label for="salary2">Зарплата 2 члена семьи</label>
+      <input type="number" id="salary2" placeholder="Например: 60000" />
+
+      <label for="extraIncome">Дополнительный доход</label>
+      <input type="number" id="extraIncome" placeholder="Подработки, аренда, премии" />
+    </section>
+
+    <!-- Блок обязательных расходов -->
+    <section class="section">
+      <h3>Обязательные расходы</h3>
+
+      <label for="rent">Аренда / ипотека</label>
+      <input type="number" id="rent" placeholder="Например: 40000" />
+
+      <label for="utilities">Коммунальные услуги</label>
+      <input type="number" id="utilities" placeholder="Например: 8000" />
+
+      <label for="food">Продукты</label>
+      <input type="number" id="food" placeholder="Например: 30000" />
+
+      <label for="transport">Транспорт</label>
+      <input type="number" id="transport" placeholder="Например: 10000" />
+
+      <label for="loans">Кредиты / долги</label>
+      <input type="number" id="loans" placeholder="Например: 15000" />
+
+      <label for="education">Обучение</label>
+      <input type="number" id="education" placeholder="Курсы, школа, книги" />
+    </section>
+
+    <!-- Блок дополнительных расходов -->
+    <section class="section">
+      <h3>Дополнительные расходы</h3>
+
+      <label for="entertainment">Развлечения</label>
+      <input type="number" id="entertainment" placeholder="Кино, кафе, отдых" />
+
+      <label for="health">Здоровье</label>
+      <input type="number" id="health" placeholder="Лекарства, врачи, спорт" />
+
+      <label for="other">Прочие расходы</label>
+      <input type="number" id="other" placeholder="Одежда, подарки и другое" />
+    </section>
+
+    <!-- Кнопки действий -->
+    <div class="actions">
+      <button type="button" id="calculateBtn" class="action-primary">Рассчитать бюджет</button>
+      <button type="button" id="resetBtn" class="action-secondary">Сбросить поля</button>
+    </div>
+
+    <!-- Блок результата -->
+    <div id="result" class="result" hidden></div>
+
+    <footer>
+      Семейный бюджет рассчитывается на один месяц.
+    </footer>
+  </main>
+
+  <!-- Кнопка переключения темы (правый нижний угол) -->
+  <button id="themeToggle" class="theme-toggle" type="button">🌙 Тёмная тема</button>
+
+  <script src="script.js"></script>
+</body>
+</html>
